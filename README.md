@@ -35,7 +35,12 @@ It signs in, trains every turn, races your schedule, answers every event, buys t
 </div>
 
 > [!TIP]
-> **Playing on Global? Visit umas.gg, our community site!** See club rankings, trainer profiles and Team Trials, find parents and use the calculators. It is also built into Icarus, on its own page in the dashboard. [Go to umas.gg](https://umas.gg/)
+> <a href="https://umas.gg/"><img src="images/suite/umas.png" alt="umas.gg" width="92" height="92" align="left" hspace="14" /></a>
+>
+> **Meet [umas.gg](https://umas.gg/), our community site for Global players.**<br />
+> See how your club ranks, look up trainer profiles, follow Team Trials, find your next parents and plan with the calculators. It has its own page inside Icarus too.
+>
+> [![Visit umas.gg](https://img.shields.io/badge/Visit-umas.gg-B884E0?style=for-the-badge)](https://umas.gg/)
 
 ---
 
