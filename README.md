@@ -28,9 +28,9 @@ It signs in, trains every turn, races your schedule, answers every event, buys t
 
 **[Website](https://icarus-uma.com/)** · **[Setup guide](https://icarus-uma.com/setup/)** · **[What's new](https://icarus-uma.com/changelog/)** · **[FAQ](https://icarus-uma.com/faq/)**
 
-<a href="https://icarus-uma.com/"><img src="images/training.webp" alt="An account's Training tab in Icarus, shown with sample data" width="860" /></a>
+<a href="https://icarus-uma.com/"><img src="images/training.webp" alt="An account's Training tab in Icarus 5.9" width="860" /></a>
 
-<sub>An account's Training tab, shown with sample data. <a href="https://icarus-uma.com/#try">Click through the real interface on the website.</a></sub>
+<sub>An account's Training tab in Icarus 5.9. <a href="https://icarus-uma.com/#try">Click through the real interface on the website.</a></sub>
 
 </div>
 
@@ -260,10 +260,14 @@ More answers: **[icarus-uma.com/faq](https://icarus-uma.com/faq/)**.
 | ![Veterans](images/screenshots/veterans.webp) | ![Dailies](images/screenshots/dailies.webp) |
 | **Events** | **Statistics** |
 | ![Events](images/screenshots/events.webp) | ![Statistics](images/screenshots/statistics.webp) |
+| **Race schedule** | **Gacha** |
+| ![Race schedule](images/screenshots/races.webp) | ![Gacha](images/screenshots/gacha.webp) |
+| **Support cards** | **Trainees** |
+| ![Support cards](images/screenshots/cards.webp) | ![Trainees](images/screenshots/trainees.webp) |
 
 </div>
 
-*Icarus 5.9 with sample data: the names, IDs and numbers in these pictures are made up. [Click through the real interface on the website.](https://icarus-uma.com/#try)*
+*Taken from Icarus 5.9 on a real account. Other players' names and all IDs are changed. [Click through the real interface on the website.](https://icarus-uma.com/#try)*
 
 ---
 
