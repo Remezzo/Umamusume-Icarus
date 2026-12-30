@@ -28,9 +28,9 @@ It signs in, trains every turn, races your schedule, answers every event, buys t
 
 **[Website](https://icarus-uma.com/)** · **[Setup guide](https://icarus-uma.com/setup/)** · **[What's new](https://icarus-uma.com/changelog/)** · **[FAQ](https://icarus-uma.com/faq/)**
 
-<a href="https://icarus-uma.com/"><img src="images/dashboard.webp" alt="The Icarus dashboard, shown with sample data" width="860" /></a>
+<a href="https://icarus-uma.com/"><img src="images/training.webp" alt="An account's Training tab in Icarus, shown with sample data" width="860" /></a>
 
-<sub>The Icarus dashboard, shown with sample data. <a href="https://icarus-uma.com/#try">Click through the real interface on the website.</a></sub>
+<sub>An account's Training tab, shown with sample data. <a href="https://icarus-uma.com/#try">Click through the real interface on the website.</a></sub>
 
 </div>
 
@@ -247,6 +247,26 @@ More answers: **[icarus-uma.com/faq](https://icarus-uma.com/faq/)**.
 
 ---
 
+## Screenshots
+
+<div align="center">
+
+| Dashboard | Accounts |
+|:---:|:---:|
+| ![Dashboard](images/screenshots/dashboard.webp) | ![Accounts](images/screenshots/accounts.webp) |
+| **Decks** | **Skills to buy** |
+| ![Decks](images/screenshots/deck.webp) | ![Skills to buy](images/screenshots/skills.webp) |
+| **Veterans** | **Dailies** |
+| ![Veterans](images/screenshots/veterans.webp) | ![Dailies](images/screenshots/dailies.webp) |
+| **Events** | **Statistics** |
+| ![Events](images/screenshots/events.webp) | ![Statistics](images/screenshots/statistics.webp) |
+
+</div>
+
+*Icarus 5.9 with sample data: the names, IDs and numbers in these pictures are made up. [Click through the real interface on the website.](https://icarus-uma.com/#try)*
+
+---
+
 ## The Icarus Suite
 
 Six tools for Umamusume: Pretty Derby, made to go together. Pick the ones you need.
@@ -301,6 +321,10 @@ Skip what you've seen, play in your language, and weigh every turn with a live a
 </table>
 
 <sub>Also on GitHub: <a href="https://github.com/Remezzo/Umamusume-Un-Follower">Un-Follower</a> cleans up your follow list, and <a href="https://github.com/Remezzo/Umamusume-Fan-Tracker">Club Manager</a> posts club leaderboards to Discord.</sub>
+
+## License
+
+Icarus is proprietary, closed-source software. You may download and run the official release for your own personal use. You may not modify it, redistribute it, reverse engineer it or use any part of it in your own projects. The full terms are in [LICENSE](LICENSE), the same as [on the website](https://icarus-uma.com/license.txt).
 
 ---
 

@@ -1,80 +1,134 @@
-Icarus — Proprietary Software License
+Icarus — Proprietary Closed-Source Software License
 Copyright (c) 2026 Remezzo. All rights reserved.
+Last updated: December 29, 2026
 
-Icarus ("the Software") — including its source code, compiled builds, web and UI
-assets, documentation, and all associated materials — is the exclusive property of
-its author ("the Author"). The Software is made publicly viewable and available for
-download as a courtesy. It is NOT open-source software, and no rights are granted
-except those expressly stated below.
+Icarus ("the Software") is proprietary, closed-source software. The Software,
+including its source code, object and compiled code, algorithms, structure,
+logic, protocols, design, web and UI assets, documentation, and all associated
+materials, is the exclusive property of its author ("the Author") and is
+protected by copyright, trade-secret, and other intellectual-property laws. The
+source code is confidential and is not published, licensed, or made available
+to You. No rights are granted except those expressly stated below.
 
 ------------------------------------------------------------------------------
 PLAIN-LANGUAGE SUMMARY  (the formal terms below control in case of any conflict)
 
-  You MAY:   download and use the official Icarus release, and read the source
-             code for reference.
-  You MAY NOT: use Icarus, or any part of its code, in your own projects — you
-             may not copy, modify, reuse, redistribute, or build on it.
-  All rights are reserved by the Author.
+  You MAY:     download and run the official, unmodified Icarus release for
+               your own personal use.
+  You MAY NOT: reverse engineer, decompile, disassemble, deobfuscate, unpack,
+               decrypt, or otherwise try to recover Icarus's source code or
+               how it works; copy, modify, patch, crack, or redistribute it; or
+               use any part of it, or anything learned from it, in your own
+               projects.
+  Icarus is closed source. All rights are reserved by the Author.
 ------------------------------------------------------------------------------
 
 1. DEFINITIONS
-   "Software" means Icarus in every form: its source code, object and compiled
-   code, the released executable(s) and any runtimes bundled with them, web/UI
-   assets, configuration, and documentation. "You" means the individual or entity
-   exercising the permission granted in Section 2.
+   "Software" means Icarus in every form and version: its source code, object
+   and compiled code, the released executable(s), any runtimes, libraries, and
+   data bundled with them, sealed or encrypted assets, web/UI assets,
+   configuration formats, network and file protocols, documentation, and any
+   update, patch, or later release. "You" means the individual or entity
+   exercising the permission granted in Section 2. "Official Release" means a
+   build of the Software published by the Author on https://icarus-uma.com/ or
+   https://github.com/Remezzo/Umamusume-Icarus, in the unmodified form the
+   Author published it.
 
 2. LIMITED PERMISSION
    Subject to Your full and continuing compliance with this License, the Author
-   grants You a personal, non-exclusive, non-transferable, and revocable permission
-   to (a) download and run the official, unmodified released build of the Software
-   for Your own personal use, and (b) view the publicly published source code for
-   reference only. No other rights are granted.
+   grants You a personal, non-exclusive, non-transferable, non-sublicensable,
+   and revocable permission to download, install, and run the Official Release
+   on devices You own or control, solely for Your own personal, non-commercial
+   use. No other rights are granted. No right to receive, view, or use the
+   source code is granted under any circumstances.
 
 3. RESTRICTIONS
    Except as expressly permitted in Section 2, You may NOT, in whole or in part,
-   directly or indirectly:
-     (a) use the Software, or any portion of its source code, structure, logic, or
-         design, in any other software, product, project, or work of any kind —
-         whether commercial or non-commercial, closed- or open-source, free or paid;
-     (b) copy, reproduce, modify, adapt, translate, or create derivative works of
-         the Software;
-     (c) distribute, publish, mirror, sublicense, sell, rent, lease, lend, or
-         otherwise make the Software available to any third party;
-     (d) reverse engineer, decompile, disassemble, deobfuscate, or otherwise attempt
-         to reconstruct or discover the source code of any compiled build, except to
-         the exact extent this restriction cannot be prohibited under applicable law;
-     (e) remove, alter, or obscure any copyright, license, ownership, or attribution
-         notice in or on the Software.
+   directly or indirectly, yourself or through any other person or tool:
+     (a) reverse engineer, decompile, disassemble, deobfuscate, unpack,
+         decrypt, or otherwise attempt to derive, reconstruct, or discover the
+         source code, algorithms, structure, logic, protocols, or internal
+         workings of the Software;
+     (b) extract, dump, unseal, or decrypt any part of the Software, including
+         its embedded or encrypted assets, keys, or payloads, whether from its
+         files, from memory while it runs, or from its network traffic;
+     (c) circumvent, disable, or tamper with any protection, obfuscation,
+         encryption, integrity check, signature check, licensing, or update
+         mechanism of the Software;
+     (d) copy, reproduce, modify, adapt, translate, patch, crack, or create
+         derivative works of the Software, or create, distribute, or use any
+         modified build, loader, plugin, or tool that alters or extends it;
+     (e) use the Software, or any portion of its code, structure, logic,
+         protocols, or design, or any information obtained from it, in any
+         other software, product, service, project, or work of any kind,
+         whether commercial or non-commercial, closed- or open-source, free or
+         paid, including to build a competing or similar product;
+     (f) use the Software or any part of it to train, fine-tune, or evaluate
+         any machine-learning or artificial-intelligence model;
+     (g) distribute, publish, mirror, upload, sublicense, sell, rent, lease,
+         lend, or otherwise make the Software available to any third party,
+         other than by linking to one of those two official pages;
+     (h) use the Software to provide a service to others, or run it on behalf
+         of anyone other than Yourself;
+     (i) remove, alter, or obscure any copyright, license, ownership, or
+         attribution notice in or on the Software.
+   Restrictions (a) to (c) apply except to the exact extent that applicable law
+   expressly permits such activity notwithstanding a contractual prohibition,
+   and then only to the minimum extent and for the sole purpose that law allows.
 
-4. RESERVATION OF RIGHTS
-   All rights not expressly granted in Section 2 are reserved by the Author. No
-   right is granted by implication, estoppel, or otherwise. This License transfers
-   no ownership of, or intellectual-property right in, the Software.
+4. CONFIDENTIALITY
+   The Software's source code, algorithms, protocols, and internal workings are
+   confidential trade secrets of the Author. Any such information You obtain,
+   by any means and whether or not in breach of this License, must be kept
+   strictly confidential and must not be used or disclosed for any purpose.
 
-5. NO WARRANTY
+5. OWNERSHIP AND RESERVATION OF RIGHTS
+   The Software is licensed, not sold. The Author retains all right, title, and
+   interest in and to the Software and every copy of it. All rights not
+   expressly granted in Section 2 are reserved by the Author. No right is
+   granted by implication, estoppel, or otherwise. This License transfers no
+   ownership of, or intellectual-property right in, the Software.
+
+6. NO WARRANTY
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-   FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
 
-6. LIMITATION OF LIABILITY
-   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHOR
-   BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
-   CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
-   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. You use the Software
-   entirely at Your own risk.
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+   You use the Software entirely at Your own risk.
 
-7. TERMINATION
+8. TERMINATION
    This License and the permission in Section 2 terminate automatically and
-   immediately if You breach any term. Upon termination You must cease all use of
-   the Software and destroy all copies in Your possession or control.
+   immediately if You breach any term. Upon termination You must cease all use
+   of the Software and destroy all copies in Your possession or control.
+   Sections 3 to 7, 9, and 10 survive termination.
 
-8. NO AFFILIATION
-   Icarus is an independent, unofficial tool. It is not affiliated with, endorsed
-   by, or sponsored by Cygames, Inc. "Umamusume: Pretty Derby" and all related names
-   and marks are the property of their respective owners. Your use of the Software
-   is Your own responsibility and may be subject to the terms of service of the
-   platforms it interacts with.
+9. ENFORCEMENT
+   Any breach of Sections 3 or 4 would cause the Author irreparable harm for
+   which damages alone would not be an adequate remedy. The Author is entitled
+   to seek injunctive or other equitable relief, in addition to any other
+   remedy available at law, without having to post a bond where the law allows.
 
-9. PERMISSIONS BEYOND THIS LICENSE
-   If You want to do something this License does not allow, you must ask. Contact the
-   Author at https://github.com/Remezzo/Umamusume-Icarus for written permission.
+10. GENERAL
+   By downloading, installing, or running the Software, You accept this
+   License. If You do not accept it, do not download, install, or run the
+   Software. This License is the entire agreement between You and the Author
+   about the Software. If any provision is held unenforceable, it is enforced
+   to the maximum extent permissible and the remaining provisions stay in full
+   effect. The Author's failure to enforce any provision is not a waiver of it.
+
+11. NO AFFILIATION
+   Icarus is an independent, unofficial tool. It is not affiliated with,
+   endorsed by, or sponsored by Cygames, Inc. "Umamusume: Pretty Derby" and all
+   related names and marks are the property of their respective owners. Your
+   use of the Software is Your own responsibility and may be subject to the
+   terms of service of the platforms it interacts with.
+
+12. PERMISSIONS BEYOND THIS LICENSE
+   If You want to do something this License does not allow, you must ask. Contact
+   the Author on the Icarus Discord, https://discord.gg/wpbd3hTBDc,
+   for written permission.
