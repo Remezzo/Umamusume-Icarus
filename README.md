@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Remezzo/Umamusume-Icarus/main/icarus.png" alt="Icarus" width="120" />
+<a href="https://icarus-uma.com/"><img src="icarus.png" alt="Icarus" width="120" /></a>
 
 # Icarus
 
@@ -8,37 +8,34 @@
 
 #### Every scenario. Every account. Start to bank, hands-free.
 
-**Icarus plays Umamusume: Pretty Derby for you — through the game's own protocol, not your screen.**
-It signs in, picks up the career, trains every turn against your model, races your schedule, answers every event, buys the right skills, banks the parent, clears the box, runs your dailies, fields your Team Trials team, runs your club, tidies your friend list and starts the next career. Then it does it again. And again.
+**Icarus plays Umamusume: Pretty Derby for you, through the game's own protocol, not your screen.**
+It signs in, trains every turn, races your schedule, answers every event, buys the right skills, banks the parent, runs your dailies, looks after your club and starts the next career. Then it does it again. And again.
 
-<!--DEVONLY:START-->
-[![Download](https://img.shields.io/badge/Download-Icarus.exe-D4A017?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Icarus/releases/latest)
+[![Website](https://img.shields.io/badge/Website-icarus--uma.com-FF8A3D?style=for-the-badge)](https://icarus-uma.com/)
+&nbsp;
+[![Download](https://img.shields.io/badge/Download-Icarus_5.9-D4A017?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Icarus/releases/latest)
 &nbsp;
 [![Discord](https://img.shields.io/badge/Discord-Join_the_Icarus_hub-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpbd3hTBDc)
 
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
-![Version](https://img.shields.io/badge/release-5.4-D4A017)
+![Version](https://img.shields.io/badge/release-5.9.0-D4A017)
 ![Signed updates](https://img.shields.io/badge/updates-Ed25519_signed-1f7a4d)
-![Scenarios](https://img.shields.io/badge/scenarios-URA_%C2%B7_Unity_Cup_%C2%B7_MANT_%C2%B7_Grand_Live-2b2b2b)
+![Scenarios](https://img.shields.io/badge/scenarios-URA_%C2%B7_Unity_Cup_%C2%B7_MANT_%C2%B7_Grand_Live_%C2%B7_Grand_Masters-2b2b2b)
 ![Accounts](https://img.shields.io/badge/accounts-up_to_12-2b2b2b)
 ![License](https://img.shields.io/badge/license-Proprietary-c02626)
-<!--DEVONLY:END-->
-<!--PUBLICONLY
-[![Download](https://img.shields.io/badge/Download-Icarus.exe-D4A017?style=for-the-badge)](https://github.com/Remezzo/Umamusume-Icarus/releases/latest)
-&nbsp;
-[![Discord](https://img.shields.io/badge/Discord-Join_the_Icarus_hub-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wpbd3hTBDc)
-
-![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
-![Version](https://img.shields.io/badge/release-5.4-D4A017)
-![Signed updates](https://img.shields.io/badge/updates-Ed25519_signed-1f7a4d)
-![Scenarios](https://img.shields.io/badge/scenarios-URA_%C2%B7_Unity_Cup_%C2%B7_MANT_%C2%B7_Grand_Live-2b2b2b)
-![Accounts](https://img.shields.io/badge/accounts-up_to_12-2b2b2b)
-![License](https://img.shields.io/badge/license-Proprietary-c02626)
-PUBLICONLY-->
 
 <sub>Windows · Steam · Global client · part of the Icarus Suite</sub>
 
+**[Website](https://icarus-uma.com/)** · **[Setup guide](https://icarus-uma.com/setup/)** · **[What's new](https://icarus-uma.com/changelog/)** · **[FAQ](https://icarus-uma.com/faq/)**
+
+<a href="https://icarus-uma.com/"><img src="images/dashboard.webp" alt="The Icarus dashboard, shown with sample data" width="860" /></a>
+
+<sub>The Icarus dashboard, shown with sample data. <a href="https://icarus-uma.com/#try">Click through the real interface on the website.</a></sub>
+
 </div>
+
+> [!TIP]
+> **Playing on Global? Visit umas.gg, our community site!** See club rankings, trainer profiles and Team Trials, find parents and use the calculators. It is also built into Icarus, on its own page in the dashboard. [Go to umas.gg](https://umas.gg/)
 
 ---
 
@@ -46,64 +43,60 @@ PUBLICONLY-->
 
 | | |
 |---|---|
-| **Scenarios** | URA Finals · Unity Cup · Make a New Track · Grand Live — each with its own strategy, not one approximation stretched over four |
+| **Scenarios** | URA Finale · Unity Cup · Make a New Track (Trackblazer) · Grand Live · Grand Masters, each with its own strategy |
+| **Learned engines** | In Grand Live and Grand Masters a machine-learned engine plays every turn. Nothing to tune |
 | **Two ways to train** | Icarus plays every turn itself, **or** keeps the game's own Independent Training running back to back |
-| **Speed** | A full URA, Unity Cup or Grand Live career in about **17 minutes** — no cutscenes, no results screens, no animations, at a pace that still looks human |
-| **Accounts** | Up to **12** game accounts behind one Steam sign-in, each with its own settings, setup and history |
-| **Beyond careers** | Dailies, Team Trials team, **whole-club management**, friend-list cleanup, inventory, vouchers, support-card upgrades, reward claims |
+| **Speed** | A URA, Unity Cup or Grand Live career in about **17 minutes** at the shipped human-like pace, or set your own pace in **Speed** |
+| **Accounts** | Up to **12** game accounts behind one Steam sign-in, each with its own setup and history |
+| **Beyond careers** | Dailies, Team Trials, Champions Meeting, event rewards, clubs, friends, inventory, support cards |
 | **How it plays** | The game's own API. **No OCR. No screenshots. No clicks. No game window.** |
-| **Hands-off** | Weekly schedule, character rotation, dailies between careers, box-full cleanup, self-healing sessions |
-| **Trust** | Human-like pacing calibrated from 58 real careers · signed updates · local-only dashboard · credentials encrypted by Windows |
-| **Quality** | 11,600+ automated checks on every release, and a verifier that boots the real executable before anything ships |
+| **Hands-off** | Weekly schedule, trainee looping, dailies between careers, box-full cleanup, self-healing sessions |
+| **Trust** | Pacing calibrated from 58 real careers · signed updates · local-only dashboard · credentials encrypted by Windows |
+| **Quality** | Thousands of automated checks on every release, and a verifier that boots the real executable before anything ships |
 
 ---
 
-<!--DEVONLY:START-->
 > [!IMPORTANT]
-> ### Quick start — double-click `Start Icarus.bat`
+> ### Quick start: unzip, then double-click `Icarus.exe`
 >
-> First launch builds an isolated Python environment, installs every dependency from **prebuilt wheels** (no Visual C++ Build Tools required), fetches **Node.js** if it's missing, then starts the bot and opens the dashboard. Every launch after that is instant.
+> Everything Icarus needs is inside that one file. There is nothing else to install.
 >
-> Needs internet on the first run. If Python isn't installed and `winget` is available, the launcher handles it; otherwise grab Python 3.10–3.13 from [python.org](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"**.
-<!--DEVONLY:END-->
-<!--PUBLICONLY
-> [!IMPORTANT]
-> ### Quick start — double-click `Icarus.exe`
+> 1. **[Download `Icarus.zip`](https://github.com/Remezzo/Umamusume-Icarus/releases/latest)** here or from **[icarus-uma.com](https://icarus-uma.com/download/)**. It is the same file in both places.
+> 2. Unzip it and keep the `Icarus` folder somewhere of its own (not Downloads). Your settings, sign-in and history live beside `Icarus.exe`.
+> 3. Double-click `Icarus.exe`. Windows may show *Windows protected your PC*, because Icarus is signed with its own certificate. Choose **More info**, then **Run anyway**. The dashboard opens at <http://127.0.0.1:1717>.
+> 4. **Sign in to Steam once** with the account that owns Umamusume. Every later sign-in is unattended.
+> 5. Open your account, pick the deck, friend card, trainee and parents, and press **Start**.
 >
-> That is the whole setup. Everything Icarus needs is inside that one file —
-> nothing to install, nothing to extract. The dashboard opens in your browser
-> at <http://127.0.0.1:1717>.
->
-> 1. Put `Icarus.exe` in a folder of its own (not Downloads — it keeps your
->    settings, sign-in and run history beside itself).
-> 2. Double-click it. Windows may warn you the first time: the build is signed,
->    but with our own certificate rather than one Microsoft already knows, so
->    SmartScreen has no reputation to go on. **More info → Run anyway.** If
->    your antivirus quarantines it, add the folder to its exclusions and
->    download it again.
-> 3. **Sign in to Steam once** with the account that owns Umamusume. The game
->    doesn't need to be open, and Icarus keeps the session — every later
->    sign-in is unattended.
-> 4. Open your account, pick the deck, friend card, trainee and parents, choose
->    a preset, and press **Start**.
-PUBLICONLY-->
+> With pictures and more detail: **[the setup guide](https://icarus-uma.com/setup/)**.
+
+---
+
+## New in 5.9
+
+- **Factor Research.** See the prize box, the Research Gauge and your reports on the Events tab. Icarus can boost careers for the gauge, collect the prizes and upgrade a spark.
+- **Sparks, your way.** Choose whether stars count, ask for a minimum number of sparks, and re-roll at the end of every career if you want to.
+- **Looping for Independent Training.** Icarus picks the uma, her deck, preset and parents for each session.
+- **Parent affinity.** See it on every parent card, and sort by it.
+- **Finer skill buying.** Pick the first turn to buy on, save SP for pink skills, or put your own list first at the career end.
+- **Trackblazer rival races** and **Champions Meeting Finals** that start by themselves.
+
+Everything in this version and the ones before it: **[What's new](https://icarus-uma.com/changelog/)**.
 
 ---
 
 ## Why the game's own API changes everything
 
-Most automation for this game watches the screen: screenshots, template matching, OCR, simulated taps. It breaks on a resolution change, a UI patch, a slow animation, a different language, or a window that lost focus — and it can only ever *guess* what the game is showing.
+Most automation for this game watches the screen: screenshots, template matching, simulated taps. It breaks on a resolution change, a UI patch or a window that lost focus, and it can only ever *guess* what the game is showing.
 
-Icarus has **no OCR, no image recognition and no synthetic input anywhere in it.** It talks to the game servers in the same protocol the game client uses, and reads cards, skills, races and events straight from your own installed game data. It doesn't guess what's on the screen. It knows what the server said.
+Icarus has **no OCR, no image recognition and no synthetic input anywhere in it.** It talks to the game servers the way the game client does, and reads cards, skills, races and events from your own installed game data.
 
 | | Screen automation | Icarus |
 |---|---|---|
 | Resolution, DPI, language | Must match its templates | Irrelevant |
-| Game window | Must stay open and in front | Not needed — the game doesn't even have to be running |
-| Your PC while it runs | Taken over | Free — use it, game on it, close the browser tab |
-| Career speed | Bound to animations and cutscenes | Bound only to human-like pacing |
-| Reading a stat | "probably 1,240 Speed" | Exactly 1,240 |
-| Failure rate on a training | Read off a tooltip, maybe | The server's own number |
+| Game window | Must stay open and in front | Not needed. The game doesn't even have to be running |
+| Your PC while it runs | Taken over | Free to use |
+| Career speed | Bound to animations and cutscenes | The pace you choose |
+| Reading a stat | "Probably 1,240 Speed" | Exactly 1,240 |
 | A new card, skill or race | Broken until someone re-templates it | Read from the game's own data |
 | A game update | Often a week of fixes | Icarus picks up the new version itself |
 
@@ -113,282 +106,203 @@ Icarus has **no OCR, no image recognition and no synthetic input anywhere in it.
 
 ### Two ways to train
 
-- **Algorithmic Training** — Icarus plays every turn itself: training, rest, recreation, infirmary, races, events, items and skills. You choose the preset; it makes the calls, turn after turn, career after career.
-- **Independent Training** — the game's own mode, kept running back to back. Icarus starts a session, the game's server plays the career, and Icarus banks it and starts the next — with your race schedule and skill lists applied. If your chosen friend card isn't on offer it keeps looking until it is; if the parents you picked are gone, it picks your best pair rather than stopping.
-- **When to stop** — after a number of careers, at a fan total, or never.
-- **Restore TP** with drinks, carats or both (drinks first) the moment it runs dry, so the loop never idles on an empty bar.
+- **Icarus plays.** Training, rest, recreation, infirmary, races, events, items and skills, turn after turn.
+- **The game plays.** Independent Training, kept running back to back. Icarus starts a session, the game's server plays it, and Icarus banks it and starts the next, with your race schedule and skill lists applied.
+- **When to stop.** After a number of careers, at a fan total, when a rule you set is met, or never.
+- **Restore TP** with bottles, free carats or both. Only Toughness 30 bottles are used, never event keepsakes, and paid carats are never spent.
 
-### A training brain you control
+### The engines
 
-- **Five boxes, one preset** — **Training**, **Scenario mechanics**, **Skills**, **Racing** and **Events**. Every change saves as you make it.
-- **Generate** builds a preset for the trainee you picked; **Export** and **Import** share them as files.
-- **Scoring model** — stat weights and caps, per-year mood and energy thresholds, failure-risk limits, rest and summer-camp policy, friendship and bond value, hint value, support-card synergy.
-- **Watch it think** — the live **Training evaluation** shows every facility's score and why the winner won; **Decision reasoning** explains every move, turn by turn.
-- **Events** — a full event-outcome database picks the best choice for your build, with per-preset overrides.
-
-### Every scenario, done properly
-
-- **URA Finals** — the classic, finals included.
-- **Unity Cup** — team roster, divisions and team races.
-- **Make a New Track (MANT)** — the item shop with per-item priorities and budget floors, and a dedicated scorer for the last two turns.
-- **Grand Live** — songs follow the **Hype gauge** so concerts land as **Great Successes**; techniques once the gauge is full; in the Senior year it buys toward **18 songs by turn 70** for the rare scenario skill. Songs follow the Game8 tier list, lessons follow uma.guide's ratings, and energy lessons are taken only when energy is low enough to need them.
+- **Learned engine (Grand Live and Grand Masters).** A machine-learned model plays every turn: trainings, rest, outings, songs and lessons, knowledge fragments and Wisdom. Grand Masters is played by the built-in **GM-24**, which also works toward the trainee's pink skills. Booked races and career goals always come first.
+- **Logic Based (every other scenario).** It ranks the five facilities by what each one adds to the career's final rank. Press **Generate** for the trainee you picked, or set the limits yourself.
+- **Watch it think.** The live **Training evaluation** shows what was picked each turn, and why.
 
 ### Racing that protects the career
 
-- **Your schedule is in charge.** Nothing ever skips a race you booked — Icarus warns you about a risky plan, it never overrides it.
-- **Objectives** — it enters the right race for every career goal, including turns where more than one race satisfies it, and never burns a turn on the wrong one.
-- **Fan farming** — every free turn after the debut gets the best G1, G2 or G3 she's suited for: G1 first, then the most fans. Algorithmic careers leave summer camp to training.
-- **Fan support** — suited G1s on free turns in years 1–2, so fan goals are met without you planning them.
-- **Run every suited G1** — or build the schedule by hand, filtered by surface, distance and running style.
-- **Clocks** — retry a lost race with an Alarm Clock on the races you mark, or spend them freely.
-- **Back-to-back racing** — the game's hidden streak penalty is flagged before it costs you stats.
+- **Your schedule is in charge.** Nothing ever skips a race you booked. Icarus warns you about a risky plan, it never overrides it.
+- **Objectives.** It enters the right race for every career goal.
+- **Fan farming**, **every suited G1**, or a schedule built by hand, filtered by surface, distance and running style.
+- **Clocks.** Retry a lost race with an Alarm Clock on the races you mark.
 
 ### Skills it buys like an expert would
 
-- **Your list, top to bottom.** Skills you list are bought before anything Icarus would choose — and a bare name takes the whole ○ → ◎ ladder.
-- **Then, in a proven order:** the scenario's own skills (the best rating per SP on the shelf), then skills that work in any race, then style and distance skills she's B or better at, then debuffs, then greens, and last anything for a style or distance she can't run. Inside a tier, the most rating per SP wins; a ◎ is valued at what it *adds* over the ○.
-- **Mid-career, at your threshold** (say 400 SP) it buys only useful skills — your list, or the top tiers — never junk just to spend points. **At the career end it spends everything.**
-- **Every skill the shop really sells.** Icarus knows the exact shop for each career — the skills the deck hinted plus the trainee's own set at her potential — and never sends a skill the game would refuse.
-- **Suggest from deck & uma** fills the list with everything this career can actually offer, in the order the buyer would take it, narrowed by surface, distance and style.
-- **23 skill groups** — buy or ban a whole category at once: by what a skill *is* (gold, green, unique, debuff, ◎), what it *does* (speed, acceleration, recovery, start, positioning, vision), where it applies, and the style, distance or surface it's tied to. Want no golds? Tick one box.
-- **Total transparency** — at every career end the log says what was bought, what the game refused, how many skill points were left, and why.
+- **Your list first**, then the scenario's own skills, then what suits your trainee, most rating per point first.
+- **Mid-career it buys useful skills only. At the career end it spends everything**, or waits and lets you pick the last ones yourself.
+- **23 skill groups** to buy or ban in one click: golds, greens, debuffs, recovery, acceleration, a distance, a style and more.
+- **Pink skills.** Icarus evolves up to two when their conditions are met.
+- **Clear logs.** Every purchase with its reason, its price and the SP left.
 
-### Decks, friends and parents
+### Decks, friends, parents and sparks
 
-- **Recommend from card data** — proposes a deck from the cards' own effects, before you've run a single career.
-- **Suggest from run history** — ranks your cards by the careers they actually produced and names the weakest link in your current deck. **Save as new deck** writes it to the slot you pick.
-- **Smart pickers** — search, sort and filter trainees by aptitude grade; filter friend cards by type, rarity, limit break or the people you follow; a card the career can't start with is greyed out *with the reason*.
-- **Friend support done right** — automatic picks only ever borrow an **SSR at max limit break**. Pick a specific friend's card and Icarus keeps it across refreshes, re-rolling the list until that card turns up.
-- **Parents** — owned or borrowed, sorted four ways, with a spark filter whose thresholds count the stars across the parent *and* both of its parents. Every spark the game can roll is searchable.
-- **Inheritance preview** — projected aptitudes at career start, with both lineages pooled.
-- **Borrowed parents** — a backup swaps in automatically when a borrow is refused, and the daily borrow limit is tracked for you.
-- **Parents in use are untouchable.** Nothing Icarus deletes can ever be a parent you're running.
-- **Hover anything** — a skill shows the game's description, cost and rating; a parent shows its stats and the sparks of it and both its parents.
+- **Recommend a deck** from the cards' own effects, or from the careers your cards actually produced.
+- **Friend cards.** Pick one and Icarus refreshes the list until it turns up.
+- **Parents.** Owned or borrowed, with affinity, an inheritance preview and a search over every spark the game can roll.
+- **Spark re-roll.** List the sparks you want, and Icarus uses the game's re-roll and keeps the better set.
 
-### Veterans that manage themselves
+### Looping and veterans
 
-- **Every trained uma scored 0–100 as a parent.** Drag the keep score and flag everything below it in one move.
-- **Box full? Handled.** With auto-delete on, Icarus clears the weakest unprotected veterans and retries the start — on the very first start of a run too. No more waking up to a loop stopped at "storage full".
-- **Protected, always:** favourites, locked umas, Team Trials members, parents in use, parents of other veterans, and the last of each kind.
+- **Looping.** A pool of umas, each with her own deck, preset and running style, farmed for the sparks you want. It only ever uses your own parents.
+- **Every veteran scored 0 to 100 as a parent.** With auto-delete on, a full box clears itself.
+- **Always protected:** favourites, locked umas, Team Trials members and parents in use.
 
 ### Up to 12 accounts, one dashboard
 
-- **Sign in to Steam once.** Every other game account is reached with its own Data Link password — add them one at a time, or **paste a whole list** and Icarus checks each password with the game as it adds it.
-- **Every account keeps its own setup** — preset, deck, trainee, parents, rotation — saved when you switch and restored when you come back.
-- **Visit now** refreshes any account and comes straight back; **Claim on all** visits every account and collects everything.
-- **Safe by design** — Icarus refuses any switch that would strand an account without its Data Link password.
+- **Sign in to Steam once.** Every other account is reached with its own Data Link password. Add them one at a time or paste a list.
+- **Every account keeps its own setup**: preset, deck, trainee, parents and looping.
+- **Claim on all** visits every account and collects everything.
 
-### Run your whole club
+### Dailies and events
 
-From any account in a club, Icarus handles the club work for you:
+- **Reward collection**, **Team Trials**, **Daily Races**, **Legend Races** and the **Daily Shop**, on their own or between careers.
+- **Champions Meeting.** The day's entries with your team or Icarus's best three, and every result with its opponents.
+- **Transfer event** and **Factor Research**, both off until you switch them on.
+- **Gacha tab.** Banners, rate-up cards and exchange points. Every pull asks you to confirm its exact cost.
 
-- **Invite trainers** by pasting Trainer IDs — it skips members and people already invited — and withdraw invites.
-- **Fans this month** for every member, tracked from the first reading of the month.
-- **Leader controls** — promote, demote, remove members, hand over the club, and edit its name, intro, join rules and playstyle.
-- **Not in a club yet?** See your invites and accept one, ask to join a club by its ID, or found your own.
-- **Donations on autopilot** — donate to members' open requests automatically (up to the game's daily limit, oldest request first, only items you hold, never to your own request), or by hand.
-- **Item requests** — request what you need and **keep it requested**: Icarus asks again each time the last request closes.
-- Club and Team Trials steps run between careers for the running account, paced and spaced out.
+### Clubs, friends and inventory
 
-### Friends, inventory and cards
-
-- **Friends** — follow by pasting Trainer IDs; see who follows the account and who it follows, with last logins and mutuals marked.
-- **Clean up** — remove inactive followers or unfollow inactive accounts after the period you choose. Mutuals are protected, it stops at the first refusal, and someone whose last login can't be seen is never counted as inactive.
-- **Inventory** — everything the account holds, with Monies, Carats and Support Points up top; **sell** what the game buys back at the game's own price.
-- **Vouchers** — redeem a brand-new account's Head Start 3★ Voucher for the trainee you want.
-- **Support cards** — your collection as card art with copies, level and limit breaks; **limit break**, **level up** or both, up to five at a time, each showing its cost first — and save them straight to a deck.
-
-### Team Trials, handled
-
-- **Auto-select your team** — the strongest veteran in every slot of all five races, one per character, each on her best running style. Run it now or once a day before Team Trials; the team is only saved when it beats the one you have.
-- **Spend RP your way** — wait for a full bar and race it in one sitting, or race each point as it comes back. Choose the opponent: strongest, medium or weakest.
-
-### Dailies, without lifting a finger
-
-- **Reward collection**, **Team Trials**, **Daily Races** (Moonlight Sho by default, or pick by reward), **Legend Races** against the boss you choose, and the **Daily Shop**.
-- **Between careers** — with **Run between careers** on, any ticked daily that's ready runs between two careers, after a short human-like wait.
-- **Counted against the game's own daily reset** (11:00 US Eastern), so an interrupted day picks up where it stopped. A Legend race a previous run left half-entered is finished without a new entry.
-- Independent Training is never held up by dailies — starting and banking always come first.
-
-### Character rotation
-
-Queue trainees per account — Oguri Cap ×5, Vodka ×4, Fine Motion ×6 — and drag them into the order you want. Icarus only queues trainees the account owns, switches between them as careers finish, and repairs the queue itself if something goes wrong. Restart mid-queue and it picks up on the same trainee.
-
-### A weekly schedule that's always in charge
-
-- **Time windows per day of the week** that start and stop Icarus, with dailies and breaks built in, plus saved **templates**.
-- **Master switch with exceptions** — turn Icarus off but keep, say, the dailies or Independent Training alive.
-- **Stop means stop** — press Stop inside a window and it stays stopped until the next window, even across a restart. The schedule only ever stops a run it started.
+- **Clubs.** Invite trainers, promote, demote and remove members, see fans this month, and donate to requests by hand or automatically.
+- **Friends.** Follow by Trainer ID and clean up inactive follows. Mutuals are protected.
+- **Inventory and support cards.** Sell, redeem, limit break and level up, each showing its cost first.
 
 ### A dashboard built for watching it work
 
-- **Dashboard** — what Icarus is doing right now with Start, Pause, Resume and Stop; the live career; what happens next; History and Trends for every finished career; and your **Roster** — every trainee with her Bond level, her careers and her place in the queue.
-- **The live rail** — right now, what needs attention, what's next, **Today** across every account (Independent Training runs, fans, carats, claims), her condition and the next race. Stats, training evaluation, decisions, races run, skills and purchases, finished careers and recent activity update as she plays.
-- **Accounts** — each card shows what that account is doing; open one for Overview, Training, Dailies, Veterans, Support Cards, Clubs, Friends, Inventory and Activity.
-- **Statistics** — finished careers by range (today, 7 days, 30 days, all time), scenario, outcome or text; per account; leaderboards and a Hall of Fame.
-- **Logs** — Activity as readable cards and the full Console, filterable, with one-click export. Whatever goes wrong, the log explains it in plain language: what it tried, what the game answered, and what to do.
-- **Help, built in** — getting started, how the loop behaves, which skills it buys, clubs and friends, troubleshooting, an **error-code lookup that filters as you type** (every error the game can answer with, in the game's own words, plus what Icarus does about it), **every function** explained, and a glossary.
-- **What's New** for every build, health checks, game-data tools, and a diagnostics bundle with passwords, tokens, webhook URLs and Trainer IDs masked.
-
-### Discord notifications
-
-Rich posts when a career finishes or the bot stops: grade, rank, final stats, fans, **every skill bought by name**, races run, inheritance sparks and session timing. As many endpoints as you like, you choose what goes in each post, and **Mention on errors** pings you only when something needs you.
+- **Dashboard, Statistics and Logs.** The live career, every finished one, leaderboards, a Hall of Fame, and logs that explain themselves in plain words.
+- **A weekly schedule** with time windows per day, dailies and breaks built in.
+- **Discord notifications** when a career finishes or something needs you.
+- **umas.gg built in**, for finding parents and support cards and planning your carats.
+- **Help, built in**, with an error-code lookup that filters as you type.
 
 ### It heals itself
 
-- **A health check every turn.** A career the game won't advance is recorded, abandoned and started fresh.
-- **Session recovery** — an expired session is renewed and the career carries on.
-- **Steam hiccups** never cost you your sign-in; only a genuinely expired login asks you again.
-- **Busy servers and maintenance** are waited out and retried, never hammered — maintenance never counts as a failure.
-- **Game updates** — Icarus picks up the new game version itself and adopts a server data update mid-run instead of stalling.
-- **Never stuck "running"** — every way a run can end is reported, on the dashboard and in Discord.
-
-### Comfortable to use
-
-- **Accessibility** — text size, colour-vision palettes (protanopia, deuteranopia, tritanopia), high contrast and reduced motion.
-- **Saves as you change** — no Save buttons to forget.
-- **Remote access (optional, off by default)** — reach your dashboard through your own tunnel by allowing its hostname.
+- **Expired sessions** are renewed and the career carries on.
+- **Maintenance and busy servers** are waited out, never hammered.
+- **Game updates** are picked up on their own.
 
 ---
 
 ## Built to be trusted
 
-- **Human-like pacing, calibrated from 58 real careers.** Every request is paced like a person tapping through the game, with natural variation and short pauses between races. The pacing is part of the build: it can't be dialled down to something that looks mechanical — so no Icarus user's shortcuts put everyone else at risk.
-- **Your credentials stay on your PC.** The Steam session and Data Link passwords are encrypted with Windows' own protection for your user account. Nothing goes anywhere except the game's and Steam's own servers.
-- **Local by default.** The dashboard listens on your own machine only, and refuses requests from other websites.
-- **Signed updates.** Every release is signed; both the in-app updater and the manual updater install only a release whose signature and checksum verify.
-- **Tamper-proof.** The build is compiled and obfuscated, its settings are sealed, and a modified build refuses to run. One copy per PC, so two instances can never fight over one account.
-- **Scrubbed logs.** Exports and diagnostics leave out tokens, passwords and personal paths.
+- **Human-like pacing, calibrated from 58 real careers.** **Speed** lets you choose a turn delay or a target career time instead. The faster you go, the less human it looks, and the risk is yours.
+- **Your credentials stay on your PC**, encrypted with Windows' own protection. They only ever go to the game's and Steam's own servers to sign you in.
+- **Local by default.** The dashboard answers only your own PC.
+- **Signed updates.** The updater installs only a release whose signature verifies.
+- **Scrubbed logs.** Exports leave out tokens, passwords and personal paths.
 
 ---
 
 ## Requirements
 
-- **Windows 10 or 11**, and a Steam account that owns Umamusume: Pretty Derby (Global) — Linux works too via Wine, see below
-<!--DEVONLY:START-->
-- **Python 3.10–3.13** and **Node.js** — the launcher installs both if they're missing
-<!--DEVONLY:END-->
-<!--PUBLICONLY
-- **Nothing else to install.** Everything ships inside `Icarus.exe`.
-PUBLICONLY-->
-- Internet access
+- **Windows 10 or 11**, 64-bit
+- A Steam account that owns Umamusume: Pretty Derby (**Global**)
+- The Trainer ID and Data Link password of each account you want to run
 
-## Using it
-
-<!--DEVONLY:START-->
-1. Double-click **`Start Icarus.bat`**. The dashboard opens at <http://127.0.0.1:1616>.
-<!--DEVONLY:END-->
-<!--PUBLICONLY
-1. Double-click **`Icarus.exe`**. The dashboard opens at <http://127.0.0.1:1717>.
-PUBLICONLY-->
-2. **Sign in to Steam** once — on the Accounts page, or Settings → Game access. Add your other game accounts with their Data Link passwords.
-3. Open an account → **Training**: pick the deck, the friend card, the trainee and two parents, then the scenario and the training type.
-4. Tune the preset in its five boxes, or press **Generate**.
-5. Press **Run now** — or set up the **Schedule**, **Character rotation** and **dailies between careers**, and walk away.
-
-The console window *is* Icarus — closing it stops everything. Closing the browser tab changes nothing; reopen the address and you're back.
+**Linux:** there is no Linux version, but Icarus can run under [Wine](https://www.winehq.org/) or Proton. Put `Icarus.exe` in a folder of its own and run `wine Icarus.exe` from there. If it gives you trouble, ask on the [Discord](https://discord.gg/wpbd3hTBDc).
 
 ## Updating
 
-When a new version is out: **Settings → Updates → Check for updates → Download & install**, then restart. Accounts, presets and history are kept — only the program is replaced — and only a signed release is ever installed. If Icarus can't start at all, `Update Icarus.bat` beside it does the same, with the same signature check.
+Icarus tells you when a new version is out. **Settings → Updates → Check for updates → Download & install**, then restart. Your accounts, presets and history are kept, and **Roll back** returns to the version you had before.
 
-<!--DEVONLY:START-->
-## Manual setup
-
-```bash
-# Python 3.10–3.13 and Node.js already installed
-pip install --prefer-binary -r requirements.txt   # --prefer-binary avoids needing a C++ compiler
-npm install
-python main.py
-```
-<!--DEVONLY:END-->
-
-## Running on Linux (Wine)
-
-Icarus targets Windows, but it runs well under [Wine](https://www.winehq.org/). The steps below are written for Arch-based distros; on Debian/Ubuntu substitute `sudo apt install` for `sudo pacman -S`.
-
-1. **Get the file.** Download `Icarus.exe` from the Releases page and put it in a folder of its own — it unpacks what it needs beside itself on the first run.
-2. **Install Wine and Winetricks.**
-
-   ```bash
-   sudo pacman -S wine winetricks        # Arch
-   # sudo apt install wine winetricks    # Debian/Ubuntu
-   ```
-
-3. **Install the common Windows dependencies** through Winetricks:
-
-   ```bash
-   winetricks vcrun2019 dotnet48 corefonts
-   ```
-
-4. **Configure Wine.** Run `winecfg` and set the Windows version to **Windows 10** (recommended) or Windows 11.
-5. **Run Icarus.** Open a terminal *in the folder containing the executable*, then:
-
-   ```bash
-   wine Icarus.exe
-   ```
-
-   Sign in to Steam as usual — the dashboard opens at the address Icarus prints in its console.
-
-> [!TIP]
-> **"Node.js is only supported on Windows 8.1, Windows Server 2012 R2, or higher"** — open the Wine registry editor with `wine regedit`, go to `HKEY_CURRENT_USER\Environment`, create a **String Value** named `NODE_SKIP_PLATFORM_CHECK` with value `1`, then restart everything running under Wine (Icarus included).
+It works the same whether you downloaded Icarus here or from the website. If Icarus can't start at all, `Update Icarus.bat` beside it does the same job.
 
 ---
 
 ## FAQ
 
 **Does the game have to be open?**
-No. Icarus talks to the servers directly — the game doesn't need to be running, or even in front of you.
+No. Icarus talks to the servers directly.
 
 **Can I play on the account while Icarus is running it?**
-Stop Icarus first. The game and Icarus share one device seat, so signing in to the game on that account signs one of them out.
+Press Stop first. The game and Icarus share one sign-in, so playing while it runs signs one of them out.
 
 **How many accounts can it run?**
-Up to 12 saved accounts, one running at a time. Visits, claims, rotation and dailies move between them for you.
-
-**How long does a career take?**
-About 17 minutes for URA, Unity Cup or Grand Live, and about half an hour for MANT, at the built-in human-like pace. In Independent Training the game's own server plays the career (about 50 minutes) and Icarus starts and banks it.
+Up to 12 saved accounts, one playing at a time.
 
 **What happens after a game update?**
-Open the game once so it downloads the new data. Icarus picks up the new version itself; new cards and races appear after a restart, or straight away with **Regenerate** in Settings.
-
-**Will it ever bank a career with skill points left?**
-Only when there's genuinely nothing left in the shop for that trainee — and the log says so.
+Open the game once so it downloads the new data. Icarus picks up the new version itself.
 
 **Where's my data?**
-In the folder beside `Icarus.exe`. Nothing is stored anywhere else, and nothing leaves your PC except requests to the game and to Steam.
+In the folder beside `Icarus.exe`. Back up that folder and you have backed up everything.
 
-**Something went wrong — how do I get help?**
-Logs → Console → **Export** gives a credential-free file; Settings → Data & health → **Save bundle** gives a deeper, masked one. Post it in the [Icarus Discord](https://discord.gg/wpbd3hTBDc).
+**Does it work with the Japanese game?**
+No. This Icarus is for the Global version on Steam.
+
+**Something went wrong. How do I get help?**
+**Logs → Export log** gives you a file with personal details masked. Post it on the [Icarus Discord](https://discord.gg/wpbd3hTBDc).
+
+More answers: **[icarus-uma.com/faq](https://icarus-uma.com/faq/)**.
 
 ---
 
 ## Honest notes
 
-- **Automating the game is against Cygames' Terms of Service and carries real account risk.** Human-like pacing makes the traffic look like a person's, but nothing makes automation undetectable, and nobody should tell you otherwise. Use it in moderation, at your own risk.
-- **Keep the dashboard to yourself.** It's local-only by default. If you turn on Remote access, anyone who can reach that address controls Icarus — only do it behind a tunnel you trust.
-- **The game has no undo.** Club actions, sales, deletions and voucher redemptions are real; Icarus shows the cost first and queues them, but once they run, they're done.
+- **Automating the game is against Cygames' Terms of Service and carries real account risk.** Nothing makes automation undetectable, and nobody should tell you otherwise. Use it in moderation, at your own risk.
+- **Keep the dashboard to yourself.** If you turn on Remote access, anyone who can reach that address controls Icarus.
+- **The game has no undo.** Club actions, sales, deletions and pulls are real. Icarus shows the cost first, but once they run, they're done.
+- **Get Icarus only from [icarus-uma.com](https://icarus-uma.com/), this page or the Icarus Discord.** A copy from anywhere else may not be the real one.
 
 ---
 
 ## The Icarus Suite
 
-Every tool in the suite speaks the game's own API — the same protocol work underneath, a different job on top. All of them are available now.
+Six tools for Umamusume: Pretty Derby, made to go together. Pick the ones you need.
 
-| Tool | What it does |
-|---|---|
-| **[Icarus](https://github.com/Remezzo/Umamusume-Icarus)** | Career automation — this one. Every scenario, every turn, start to bank. |
-| **[Sundial](https://github.com/Remezzo/Umamusume-Sundial)** | A multi-account manager. Runs every account you own from one dashboard: rewards, dailies, and an Independent Training loop that starts, watches and banks careers on its own. Fully headless. |
-| **[Overseer](https://github.com/Remezzo/Umamusume-Overseer)** | A companion overlay: live translation in 25+ languages, Hyper Skip, performance enhancements, Team Trials tools, career tracking, and event, training and race prediction before you click. |
-| **[Fortuna](https://github.com/Remezzo/Umamusume-Fortuna)** | A fully headless account reroller for Global: accounts minted through pure API calls, presents claimed, the banner of your choice pulled, a transfer password published and the history recorded. |
-| **[Un-Follower](https://github.com/Remezzo/Umamusume-Un-Follower)** | Cleans up your follow list: finds inactive trainers and one-way follows, and unfollows them safely through the game's own API. |
-| **[Club Manager](https://github.com/Remezzo/Umamusume-Fan-Tracker)** | Tracks every club you care about and posts a leaderboard to Discord on its own schedule — quotas, month-end projections, roster changes, milestones and trainer lookups. |
-| **Navigator** | The research rig that captures and replays the game's wire protocol. Everything above is built on what it finds. |
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://umas.gg/"><img src="images/suite/umas.png" alt="umas.gg" width="96" height="96" /></a>
+<h3>umas.gg</h3>
+<b>The community site</b><br /><br />
+Global's club rankings, trainer profiles, Team Trials, parent search and calculators, on the web.<br /><br />
+<a href="https://umas.gg/">Website</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://icarus-uma.com/"><img src="icarus.png" alt="Icarus" width="96" height="96" /></a>
+<h3>Icarus</h3>
+<b>The headless career bot</b><br /><br />
+Plays the game for you through its own protocol, with the game off. Training, dailies and your whole account, automated.<br /><br />
+<a href="https://icarus-uma.com/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Icarus">GitHub</a> (you are here)
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://sundial.moe/"><img src="images/suite/sundial.png" alt="Sundial" width="96" height="96" /></a>
+<h3>Sundial</h3>
+<b>The Independent Training loop</b><br /><br />
+Runs the game's own Independent Training on a loop, career after career, on up to 30 Global accounts, and does your dailies too.<br /><br />
+<a href="https://sundial.moe/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Sundial">GitHub</a>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://uma-x.net/"><img src="images/suite/umamusumex.png" alt="UmamusumeX" width="96" height="96" /></a>
+<h3>UmamusumeX</h3>
+<b>The private server</b><br /><br />
+Your own private server for Global and Japan, both in English. Every scenario, any banner, every rule yours to change.<br /><br />
+<a href="https://uma-x.net/">Website</a> · <a href="https://github.com/Remezzo/UmamusumeX">GitHub</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://fortunareroller.com/"><img src="images/suite/fortuna.png" alt="Fortuna" width="96" height="96" /></a>
+<h3>Fortuna</h3>
+<b>The account reroller</b><br /><br />
+A fully headless account reroller for Global. Mints accounts and spends every carat on your banner, with the game closed.<br /><br />
+<a href="https://fortunareroller.com/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Fortuna">GitHub</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://overseer.moe/"><img src="images/suite/overseer.png" alt="Overseer" width="96" height="96" /></a>
+<h3>Overseer</h3>
+<b>The in-game companion</b><br /><br />
+Skip what you've seen, play in your language, and weigh every turn with a live advisor. Global and JP.<br /><br />
+<a href="https://overseer.moe/">Website</a> · <a href="https://github.com/Remezzo/Umamusume-Overseer">GitHub</a>
+</td>
+</tr>
+</table>
 
------
+<sub>Also on GitHub: <a href="https://github.com/Remezzo/Umamusume-Un-Follower">Un-Follower</a> cleans up your follow list, and <a href="https://github.com/Remezzo/Umamusume-Fan-Tracker">Club Manager</a> posts club leaderboards to Discord.</sub>
+
+---
 
 <div align="center">
 
-**[Download Icarus](https://github.com/Remezzo/Umamusume-Icarus/releases/latest)** · **[Join the Discord](https://discord.gg/wpbd3hTBDc)**
+**[Website](https://icarus-uma.com/)** · **[Download Icarus](https://github.com/Remezzo/Umamusume-Icarus/releases/latest)** · **[Join the Discord](https://discord.gg/wpbd3hTBDc)**
+
+<sub>Icarus is an unofficial, independent tool. It is not affiliated with, endorsed by or connected to Cygames, Inc.</sub>
 
 </div>
